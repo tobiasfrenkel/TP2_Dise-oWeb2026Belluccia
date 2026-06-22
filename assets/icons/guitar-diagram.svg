@@ -1,0 +1,104 @@
+<svg id="guitar-diagram" viewBox="0 0 420 880" xmlns="http://www.w3.org/2000/svg" fill="none">
+  <!-- ============================================================
+       DIAGRAMA DE GUITARRA ACÚSTICA — TRASTES
+       Dibujado como contorno editorial (no fotográfico) para que
+       cada parte pueda iluminarse en naranja quemado al hacer
+       hover/click sobre su nombre en la lista de la sección
+       "Componentes principales de una guitarra".
+       Grupos con id: head, neck, bridge, soundhole, body
+  ============================================================ -->
+
+  <!-- CUERDAS — debajo de todo, atraviesan mástil y boca -->
+  <g id="strings" stroke="#3D332A" stroke-width="0.8" opacity="0.55">
+    <line x1="178" y1="40"  x2="178" y2="760"/>
+    <line x1="188" y1="40"  x2="188" y2="760"/>
+    <line x1="198" y1="38"  x2="200" y2="760"/>
+    <line x1="210" y1="38"  x2="216" y2="760"/>
+    <line x1="222" y1="40"  x2="234" y2="760"/>
+    <line x1="232" y1="40"  x2="248" y2="760"/>
+  </g>
+
+  <!-- ===================== CABEZA (head) ===================== -->
+  <g id="head">
+    <path d="M152 18
+             C152 10 160 4 172 4
+             L228 4
+             C240 4 248 10 248 18
+             L248 70
+             C248 86 234 96 210 96
+             C186 96 152 86 152 70
+             Z"
+          stroke="#15110D" stroke-width="2.2"/>
+    <!-- clavijeros -->
+    <circle cx="168" cy="22" r="4.5" stroke="#15110D" stroke-width="1.6"/>
+    <circle cx="168" cy="44" r="4.5" stroke="#15110D" stroke-width="1.6"/>
+    <circle cx="168" cy="66" r="4.5" stroke="#15110D" stroke-width="1.6"/>
+    <circle cx="232" cy="22" r="4.5" stroke="#15110D" stroke-width="1.6"/>
+    <circle cx="232" cy="44" r="4.5" stroke="#15110D" stroke-width="1.6"/>
+    <circle cx="232" cy="66" r="4.5" stroke="#15110D" stroke-width="1.6"/>
+    <line x1="158" y1="22" x2="148" y2="22" stroke="#15110D" stroke-width="1.4"/>
+    <line x1="158" y1="44" x2="146" y2="44" stroke="#15110D" stroke-width="1.4"/>
+    <line x1="158" y1="66" x2="148" y2="66" stroke="#15110D" stroke-width="1.4"/>
+    <line x1="242" y1="22" x2="252" y2="22" stroke="#15110D" stroke-width="1.4"/>
+    <line x1="242" y1="44" x2="254" y2="44" stroke="#15110D" stroke-width="1.4"/>
+    <line x1="242" y1="66" x2="252" y2="66" stroke="#15110D" stroke-width="1.4"/>
+    <!-- ceja / nut -->
+    <rect x="170" y="93" width="60" height="5" fill="#15110D"/>
+  </g>
+
+  <!-- ===================== MÁSTIL (neck) ===================== -->
+  <g id="neck">
+    <path d="M178 98 L242 98 L236 400 L184 400 Z" stroke="#15110D" stroke-width="2.2"/>
+    <!-- trastes -->
+    <g stroke="#15110D" stroke-width="1" opacity="0.8">
+      <line x1="179" y1="118" x2="241" y2="118"/>
+      <line x1="179.5" y1="142" x2="240.5" y2="142"/>
+      <line x1="180" y1="168" x2="240" y2="168"/>
+      <line x1="180.5" y1="196" x2="239.5" y2="196"/>
+      <line x1="181" y1="226" x2="239" y2="226"/>
+      <line x1="181.5" y1="258" x2="238.5" y2="258"/>
+      <line x1="182" y1="292" x2="238" y2="292"/>
+      <line x1="182.5" y1="328" x2="237.5" y2="328"/>
+      <line x1="183" y1="366" x2="237" y2="366"/>
+    </g>
+    <!-- inlays -->
+    <circle cx="210" cy="155" r="2.6" fill="#C9501F"/>
+    <circle cx="210" cy="212" r="2.6" fill="#C9501F"/>
+    <circle cx="210" cy="275" r="2.6" fill="#C9501F"/>
+  </g>
+
+  <!-- ===================== CUERPO (body) ===================== -->
+  <g id="body">
+    <path d="M184 400
+             C140 410 96 440 96 510
+             C96 560 116 590 130 620
+             C100 645 88 690 88 730
+             C88 800 150 846 212 846
+             C274 846 336 800 336 730
+             C336 690 324 645 294 620
+             C308 590 328 560 328 510
+             C328 440 284 410 236 400
+             Z"
+          stroke="#15110D" stroke-width="2.4"/>
+  </g>
+
+  <!-- ===================== BOCA / soundhole ===================== -->
+  <g id="soundhole">
+    <circle cx="212" cy="525" r="62" stroke="#15110D" stroke-width="2.2"/>
+    <circle cx="212" cy="525" r="70" stroke="#15110D" stroke-width="1" opacity="0.45"/>
+  </g>
+
+  <!-- ===================== PUENTE / bridge ===================== -->
+  <g id="bridge">
+    <rect x="156" y="652" width="112" height="20" rx="3" stroke="#15110D" stroke-width="2.2"/>
+    <rect x="170" y="648" width="6" height="28" fill="#15110D"/>
+    <!-- selleta -->
+    <line x1="170" y1="648" x2="170" y2="676" stroke="#FAFAF7" stroke-width="1.4"/>
+    <circle cx="166" cy="662" r="2" fill="#15110D"/>
+    <circle cx="184" cy="662" r="2" fill="#15110D"/>
+    <circle cx="202" cy="662" r="2" fill="#15110D"/>
+    <circle cx="220" cy="662" r="2" fill="#15110D"/>
+    <circle cx="238" cy="662" r="2" fill="#15110D"/>
+    <circle cx="256" cy="662" r="2" fill="#15110D"/>
+  </g>
+</svg>

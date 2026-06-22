@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trastes — Lutería Contemporánea, Hecha a Mano</title>
+<meta name="description" content="Cursos y acompañamiento para que transformes maderas nobles en una guitarra única, construida con tus propias manos. Buenos Aires.">
+
+<!-- ============================================================
+     TIPOGRAFÍA
+     - Display: "Anton" — grotesk condensada de gran impacto,
+       usada SOLO en titulares masivos (hero, bloque editorial).
+     - Cuerpo / UI: "Inter" — grotesk neutra, pesos Light/Regular,
+       para bajadas, párrafos, navegación y microcopy.
+     - Utility: "JetBrains Mono" — para eyebrows, números de
+       proceso (01/02/03) y metadatos, simulando una ficha técnica.
+============================================================ -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+
+<!-- Capa de grano/ruido global, fija sobre toda la página -->
+<div class="grain-overlay" aria-hidden="true"></div>
+
+<!-- ============================================================
+     HEADER / NAV
+============================================================ -->
+<header class="site-header" id="site-header">
+  <div class="header-inner">
+    <a href="#top" class="logo">TRASTES</a>
+    <nav class="main-nav" aria-label="Navegación principal">
+      <a href="#inicio">Inicio</a>
+      <a href="#sobre-nosotros">Sobre Nosotros</a>
+      <a href="#cursos">Nuestros Cursos</a>
+      <a href="#construccion">Construcción</a>
+      <a href="#proceso">Proceso</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- Menú mobile (off-canvas) -->
+<nav class="mobile-nav" id="mobileNav" aria-label="Navegación mobile">
+  <a href="#inicio">Inicio</a>
+  <a href="#sobre-nosotros">Sobre Nosotros</a>
+  <a href="#cursos">Nuestros Cursos</a>
+  <a href="#construccion">Construcción</a>
+  <a href="#proceso">Proceso</a>
+  <a href="#contacto">Contacto</a>
+</nav>
+
+<main id="top">
+
+  <!-- ============================================================
+       1. HERO EDITORIAL
+       Titular partido en tres líneas con "GUITARRA" desbordando
+       el bloque de texto (igual que en el wireframe), bajada,
+       kicker de ubicación/oficio y video/imagen principal debajo.
+  ============================================================ -->
+  <section class="hero" id="inicio">
+    <div class="hero-top">
+      <p class="hero-kicker">Lutería contemporánea / Hecha a mano — En Buenos Aires</p>
+      <h1 class="hero-title">
+        <span class="line">CONSTRUÍ TU PROPIA <span class="hero-title-outline">GUITARRA</span></span>
+        <span class="line">DEJA TU HUELLA <span class="amp">&amp;</span></span>
+        <span class="line">EN TU INSTRUMENTO</span>
+      </h1>
+      <div class="hero-sub-row">
+        <p class="hero-sub">Cursos y acompañamiento para que transformes maderas nobles en una guitarra única, construida con tus propias manos.</p>
+        <a href="#cursos" class="btn btn-primary">
+          Empezar a construir
+          <img src="../assets/icons/arrow-diagonal.svg" alt="" class="icon-arrow">
+        </a>
+      </div>
+    </div>
+
+    <!-- Imagen/video principal del hero -->
+    <div class="hero-media">
+      <!-- PLACEHOLDER DE VIDEO: reemplazar src por loop cinematográfico
+           de manos trabajando una tapa armónica, luz cálida lateral. -->
+      <video class="hero-video" autoplay muted loop playsinline poster="../assets/images/hero-main.jpg">
+        <source src="../assets/videos/hero-loop.mp4" type="video/mp4">
+      </video>
+      <div class="hero-media-fade"></div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       2. SOBRE NOSOTROS
+       Eyebrow con flecha + titular editorial grande con una palabra
+       en gris (énfasis tipográfico) + mosaico fotográfico irregular
+       de 5 imágenes + bloque de stats 2x2 + CTA secundaria.
+  ============================================================ -->
+  <section class="about" id="sobre-nosotros">
+    <p class="eyebrow">
+      <img src="../assets/icons/arrow-left.svg" alt="" class="icon-eyebrow">
+      Sobre Nosotros
+    </p>
+
+    <h2 class="about-title">
+      Construimos instrumentos <span class="about-title-dim">únicos donde la madera, el tiempo y el sonido dialogan.</span>
+    </h2>
+
+    <!-- Mosaico de fotos del taller, alturas escalonadas -->
+    <div class="about-mosaic">
+      <figure class="mosaic-item mosaic-1"><img src="../assets/images/about-1.jpg" alt="Banco de trabajo del taller con herramientas de lutería colgadas en la pared"></figure>
+      <figure class="mosaic-item mosaic-2"><img src="../assets/images/about-2.jpg" alt="Detalle de un cepillo de carpintero deslizándose sobre una tabla de madera"></figure>
+      <figure class="mosaic-item mosaic-3"><img src="../assets/images/about-3.jpg" alt="Luthier afinando el ensamble de una caja de resonancia"></figure>
+      <figure class="mosaic-item mosaic-4"><img src="../assets/images/about-4.jpg" alt="Prensas de encolado sosteniendo los aros de una guitarra en construcción"></figure>
+      <figure class="mosaic-item mosaic-5"><img src="../assets/images/about-5.jpg" alt="Lijado manual del mástil de una guitarra"></figure>
+    </div>
+
+    <!-- Texto + grilla de stats -->
+    <div class="about-bottom">
+      <div class="about-copy">
+        <h3>Aprender lutería es mucho más que construir una guitarra.</h3>
+        <p>Transmitimos años de oficio, herramientas reales y procesos que convierten la curiosidad en conocimiento aplicado.</p>
+        <a href="#cursos" class="btn btn-outline">Conocé nuestros cursos</a>
+      </div>
+
+      <dl class="stats-grid">
+        <div class="stat">
+          <dt class="stat-number">15+</dt>
+          <dd class="stat-label">Años de experiencia</dd>
+          <dd class="stat-desc">Formando personas y construyendo instrumentos de manera artesanal.</dd>
+        </div>
+        <div class="stat">
+          <dt class="stat-number">100%</dt>
+          <dd class="stat-label">Práctica real</dd>
+          <dd class="stat-desc">Aprendés trabajando sobre materiales, herramientas e instrumentos.</dd>
+        </div>
+        <div class="stat">
+          <dt class="stat-number">1 a 1</dt>
+          <dd class="stat-label">Acompañamiento</dd>
+          <dd class="stat-desc">Seguimiento personalizado durante todo el proceso de aprendizaje.</dd>
+        </div>
+        <div class="stat">
+          <dt class="stat-number">300+</dt>
+          <dd class="stat-label">Alumnos formados</dd>
+          <dd class="stat-desc">Personas que comenzaron desde cero y hoy siguen creando.</dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       3. CARDS DE PRESENTACIÓN
+       Tres palabras eje del método (Construir / Aprender / Ajustar)
+       tipografiadas en outline gigante, superpuestas — funcionan
+       como puente visual antes del video ancho.
+  ============================================================ -->
+  <section class="method-words" aria-label="Nuestro método">
+    <p class="method-kicker">Aprende a crear</p>
+    <div class="method-stack">
+      <span class="method-word method-word-1">CONSTRUIR</span>
+      <span class="method-word method-word-2">AJUSTAR</span>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       4. VIDEO ANCHO
+       Pieza cinematográfica a ancho completo: luthier probando
+       una guitarra terminada en el taller, rodeado de instrumentos.
+  ============================================================ -->
+  <section class="video-wide">
+    <button class="video-wide-frame" id="videoWideTrigger" aria-label="Reproducir video del taller">
+      <img src="../assets/images/video-wide-poster.jpg" alt="Luthier probando el sonido de una guitarra terminada, rodeado de instrumentos en el taller" class="video-wide-poster">
+      <span class="video-wide-play">
+        <img src="../assets/icons/play.svg" alt="">
+      </span>
+    </button>
+  </section>
+
+  <!-- ============================================================
+       5. NUESTROS CURSOS
+       Tres niveles secuenciales (01 → 02 → 03) presentados como
+       cards con interacción hover: la card activa se expande y
+       muestra duración + CTA; las inactivas quedan en su versión
+       compacta. El numerado SÍ corresponde a un orden real de
+       progresión pedagógica, por eso se usa 01/02/03 aquí.
+  ============================================================ -->
+  <section class="courses" id="cursos">
+    <div class="courses-head">
+      <p class="eyebrow">
+        <img src="../assets/icons/arrow-left.svg" alt="" class="icon-eyebrow">
+        Nuestros Cursos
+      </p>
+      <h2 class="courses-title">El lujo del tiempo bien empleado</h2>
+    </div>
+
+    <div class="courses-row">
+      <!-- Columna social, alineada a la izquierda como en el wireframe -->
+      <div class="courses-social">
+        <a href="#" aria-label="Instagram de Trastes"><img src="../assets/icons/instagram.svg" alt=""></a>
+      </div>
+
+      <!-- Cards de curso, navegables con teclado y hover/focus -->
+      <div class="courses-cards" id="coursesCards">
+
+        <article class="course-card is-active" tabindex="0" data-index="0" style="--course-bg: url('../assets/images/curso-01.jpg');">
+          <span class="course-number">01</span>
+          <div class="course-card-body">
+            <h3 class="course-name">Primeras Resonancias</h3>
+            <p class="course-tagline">Conocé el oficio desde adentro.</p>
+            <p class="course-duration">6 meses de duración</p>
+            <p class="course-flag">Sin experiencia previa</p>
+            <a href="#contacto" class="course-cta">
+              Descubrir más
+              <img src="../assets/icons/arrow-diagonal.svg" alt="" class="icon-arrow">
+            </a>
+          </div>
+        </article>
+
+        <article class="course-card" tabindex="0" data-index="1" style="--course-bg: url('../assets/images/curso-02.jpg');">
+          <span class="course-number">02</span>
+          <div class="course-card-body">
+            <h3 class="course-name">Construcción Integral</h3>
+            <p class="course-tagline">Diseñá y construí tu instrumento.</p>
+            <p class="course-duration">12 meses de duración</p>
+            <p class="course-flag">Proyecto completo guiado</p>
+            <a href="#contacto" class="course-cta">
+              Explorar programa
+              <img src="../assets/icons/arrow-diagonal.svg" alt="" class="icon-arrow">
+            </a>
+          </div>
+        </article>
+
+        <article class="course-card" tabindex="0" data-index="2" style="--course-bg: url('../assets/images/curso-03.jpg');">
+          <span class="course-number">03</span>
+          <div class="course-card-body">
+            <h3 class="course-name">Maestría de Taller</h3>
+            <p class="course-tagline">Perfeccioná técnica, criterio y detalle.</p>
+            <p class="course-duration">12 meses de duración</p>
+            <p class="course-flag">Mentoría personalizada</p>
+            <a href="#contacto" class="course-cta">
+              Aplicar al curso
+              <img src="../assets/icons/arrow-diagonal.svg" alt="" class="icon-arrow">
+            </a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       6. SECCIÓN INTERACTIVA — PARTES DE LA GUITARRA
+       Diagrama SVG de guitarra a la izquierda + lista de
+       componentes a la derecha. Al pasar el mouse (o tocar, en
+       mobile) sobre cada nombre, la parte correspondiente del
+       dibujo se ilumina en naranja quemado y se atenúan las demás.
+  ============================================================ -->
+  <section class="parts" id="construccion">
+    <p class="eyebrow">
+      <img src="../assets/icons/arrow-left.svg" alt="" class="icon-eyebrow">
+      La Construcción
+    </p>
+
+    <div class="parts-social">
+      <a href="#" aria-label="TikTok de Trastes"><img src="../assets/icons/tiktok.svg" alt=""></a>
+      <a href="#" aria-label="YouTube de Trastes"><img src="../assets/icons/youtube.svg" alt=""></a>
+    </div>
+
+    <div class="parts-row">
+      <!-- Foto de apoyo, decorativa -->
+      <figure class="parts-photo">
+        <img src="../assets/images/componentes-foto.jpg" alt="Mano ajustando el puente sobre la tapa armónica de una guitarra">
+      </figure>
+
+      <!-- Diagrama interactivo -->
+      <div class="parts-diagram" id="partsDiagram">
+        <!-- El SVG se inyecta vía fetch en scripts.js para poder
+             manipular sus grupos internos (id="head", "neck", etc.) -->
+      </div>
+
+      <!-- Lista de partes -->
+      <div class="parts-list-wrap">
+        <p class="parts-list-title">Componentes principales de una guitarra</p>
+        <ul class="parts-list" id="partsList">
+          <li class="part-item" data-target="soundhole">
+            <span class="part-name">La tapa armónica</span>
+            <p class="part-desc">Vibra con cada cuerda y proyecta el sonido hacia afuera.</p>
+          </li>
+          <li class="part-item" data-target="soundhole">
+            <span class="part-name">La boca</span>
+            <p class="part-desc">Abertura circular que libera la resonancia de la caja.</p>
+          </li>
+          <li class="part-item is-open" data-target="bridge">
+            <span class="part-name">El puente</span>
+            <p class="part-desc">Conecta las cuerdas con la madera y transmite cada vibración.</p>
+          </li>
+          <li class="part-item" data-target="neck">
+            <span class="part-name">El mástil</span>
+            <p class="part-desc">Sostiene la tensión de las cuerdas y define la afinación.</p>
+          </li>
+          <li class="part-item" data-target="head">
+            <span class="part-name">La cabeza</span>
+            <p class="part-desc">Alberga las clavijas que ajustan cada cuerda.</p>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       7. BLOQUE EDITORIAL DE IMPACTO
+       Titular masivo "CONSTRUIDA PARA DURAR TODA LA VIDA" sobre
+       franja de color ember, con bajada y tres líneas de
+       materiales/proceso a la izquierda en formato lista.
+  ============================================================ -->
+  <section class="impact" aria-label="Construida para durar toda la vida">
+    <div class="impact-top">
+      <ul class="impact-tags">
+        <li>Materiales seleccionados.</li>
+        <li>Construcción artesanal.</li>
+        <li>Ajuste personalizado.</li>
+      </ul>
+      <h2 class="impact-title">CONSTRUIDA<br>PARA DURAR<br>TODA LA VIDA</h2>
+    </div>
+    <p class="impact-sub">Conecta las cuerdas con la madera y transmite cada vibración.</p>
+
+    <div class="impact-strip">
+      <img src="../assets/images/editorial-strip.jpg" alt="Textura cálida de barniz curado sobre madera, tono brasa">
+    </div>
+  </section>
+
+  <!-- ============================================================
+       8. BENEFICIOS / VALORES DIFERENCIALES
+       Tres columnas: Legado Duradero / Identidad Sonora /
+       Materia Prima — cada una con su copy de respaldo.
+  ============================================================ -->
+  <section class="values">
+    <div class="values-row">
+      <div class="value-col">
+        <h3 class="value-title">Legado Duradero</h3>
+        <p class="value-desc">Instrumentos creados para trascender generaciones.</p>
+      </div>
+      <div class="value-col">
+        <h3 class="value-title">Identidad Sonora</h3>
+        <p class="value-desc">Un carácter único en cada guitarra, donde cada voz es propia.</p>
+      </div>
+      <div class="value-col">
+        <h3 class="value-title">Materia Prima</h3>
+        <p class="value-desc">Maderas seleccionadas por calidad y estabilidad.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       9. GALERÍA FOTOGRÁFICA — NUESTRO PROCESO
+       Cinco fotos en fila, ancho variable, recorriendo las etapas
+       reales del proceso (selección de madera → guitarra terminada).
+  ============================================================ -->
+  <section class="process-gallery" id="proceso">
+    <div class="process-head">
+      <p class="eyebrow">
+        <img src="../assets/icons/arrow-left.svg" alt="" class="icon-eyebrow">
+        Nuestro Proceso
+      </p>
+      <h2 class="process-title">Detrás de cada guitarra <span class="process-title-italic">hay un recorrido.</span></h2>
+      <p class="process-cta-label">Conocé cada etapa.</p>
+    </div>
+
+    <div class="process-strip">
+      <figure class="process-item"><img src="../assets/images/proceso-1.jpg" alt="Selección de madera para la construcción de la guitarra"><figcaption>01 — Selección de madera</figcaption></figure>
+      <figure class="process-item"><img src="../assets/images/proceso-2.jpg" alt="Corte y planificado de las tablas de madera"><figcaption>02 — Corte y planificado</figcaption></figure>
+      <figure class="process-item"><img src="../assets/images/proceso-3.jpg" alt="Encolado de la caja de resonancia"><figcaption>03 — Encolado de la caja</figcaption></figure>
+      <figure class="process-item"><img src="../assets/images/proceso-4.jpg" alt="Barnizado de la guitarra terminada"><figcaption>04 — Barnizado</figcaption></figure>
+      <figure class="process-item"><img src="../assets/images/proceso-5.jpg" alt="Guitarra terminada lista para sonar"><figcaption>05 — Guitarra terminada</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       10. FRANJA ANIMADA DE PALABRAS
+       Cinta horizontal en loop continuo (marquee) con las palabras
+       clave del recorrido del alumno, separadas por guiones.
+  ============================================================ -->
+  <section class="marquee-band" aria-hidden="true">
+    <div class="marquee-track">
+      <span class="marquee-set">ESCUCHAR — CONSTRUIR — APRENDER — EXPERIMENTAR — TOCAR — COMPARTIR — CREAR — </span>
+      <span class="marquee-set">ESCUCHAR — CONSTRUIR — APRENDER — EXPERIMENTAR — TOCAR — COMPARTIR — CREAR — </span>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============================================================
+     11. CONTACTO Y FOOTER
+     Datos de contacto, navegación secundaria, CTA final grande
+     ("Iniciar recorrido") y línea de cierre de marca.
+============================================================ -->
+<footer class="site-footer" id="contacto">
+  <div class="footer-top">
+    <span class="footer-logo">TRASTES</span>
+    <div class="footer-contact">
+      <a href="mailto:trastes@gmail.com">trastes@gmail.com</a>
+      <a href="tel:+541112345678">+54 11 1234 5678</a>
+      <span>Buenos Aires, Argentina</span>
+    </div>
+  </div>
+
+  <div class="footer-cta">
+    <p class="footer-cta-label">El primer acorde empieza hoy</p>
+    <a href="mailto:trastes@gmail.com" class="footer-cta-title">
+      Iniciar recorrido
+      <img src="../assets/icons/arrow-diagonal.svg" alt="" class="icon-arrow icon-arrow-lg">
+    </a>
+  </div>
+
+  <div class="footer-bottom">
+    <span>© 2026 Trastes. Lutería contemporánea hecha a mano.</span>
+    <nav class="footer-nav" aria-label="Navegación del footer">
+      <a href="#inicio">Inicio</a>
+      <a href="#sobre-nosotros">Sobre Nosotros</a>
+      <a href="#cursos">Cursos</a>
+      <a href="#proceso">Proceso</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="../js/scripts.js"></script>
+</body>
+</html>
